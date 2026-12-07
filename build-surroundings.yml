@@ -1,0 +1,52 @@
+name: build-surroundings
+
+# 手動觸發：Actions -> build-surroundings -> Run workflow，
+# 輸入 lat / lon / size，跑完在 Artifacts 下載 OBJ / DXF / GeoJSON。
+on:
+  workflow_dispatch:
+    inputs:
+      lat:
+        description: "中心緯度（例如 25.075203）"
+        required: true
+        default: "25.075203"
+      lon:
+        description: "中心經度（例如 121.516761）"
+        required: true
+        default: "121.516761"
+      size:
+        description: "方框邊長（公尺）"
+        required: true
+        type: choice
+        options: ["500", "300"]
+        default: "500"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build surroundings massing
+        run: |
+          python surroundings.py \
+            --lat "${{ inputs.lat }}" \
+            --lon "${{ inputs.lon }}" \
+            --size "${{ inputs.size }}" \
+            --out out
+          cat out/stats.json
+
+      - name: Upload OBJ / DXF / GeoJSON
+        uses: actions/upload-artifact@v4
+        with:
+          name: surroundings-${{ inputs.size }}m
+          path: out/
+          retention-days: 90

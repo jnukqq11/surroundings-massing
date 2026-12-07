@@ -1,0 +1,10 @@
+# 核心依賴（已在 Python 3.12 實測通過的版本）
+pmtiles==3.8.1
+mapbox-vector-tile==2.2.0
+shapely==2.2.0
+pyproj==3.8.0
+mapbox-earcut==2.1.0
+ezdxf==1.4.5
+numpy==2.5.5
+# 網頁版（app.py）才需要；只用 CLI / GitHub Actions 可以不安裝
+streamlit==1.49.1

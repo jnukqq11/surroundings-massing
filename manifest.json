@@ -1,0 +1,512 @@
+{
+ "schema": "astra-nlsc-official-tiles-v1",
+ "createdAt": "2026-10-27",
+ "source": "NLSC I3S public 3D building service (https://i3s.nlsc.gov.tw/i3s/Service), county layers 0-21, harvested 2026-10",
+ "license": "Government-Open-Data-TW-1.0 (applicability to the I3S service to be confirmed with NLSC); non-commercial use with attribution",
+ "layer": "building",
+ "tileZoom": 14,
+ "tileBuffer": 0,
+ "properties": {
+  "id": "NLSC BUILD_ID, or the city service OBJECTID for archives that carry a provider",
+  "h": "height in metres above ground",
+  "q": "reported = official BUILD_H; mesh-extent = official mesh height used because BUILD_H differs by >30 m; estimated = BUILD_H judged impossible and replaced by an estimate (not official)",
+  "fl": "BUILD_NO, or round(h/3.3) when q=estimated",
+  "h_off": "official BUILD_H when q is not reported",
+  "rv": "flagged for review",
+  "hull": "footprint is a convex hull of the mesh (no flat roof), not the source footprint",
+  "ge": "city LoD1 archives only: ground elevation of the building (BUILD_GE, metres)"
+ },
+ "absenceIsEvidence": false,
+ "completenessProof": false,
+ "archives": [
+  {
+   "county": "南投縣",
+   "part": "南投縣",
+   "file": "nlsc-nantou.pmtiles",
+   "bytes": 7829249,
+   "sha256": "2cf94a6659f7190cd727cbc631c29c55e7139ee9f52b1b5f10a2b09fd7fa8571",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.62123,
+    23.468651,
+    121.318744,
+    24.245813
+   ],
+   "features": 231155,
+   "heightQuality": {
+    "reported": 231155
+   },
+   "convexHullFootprints": 27871
+  },
+  {
+   "county": "嘉義市",
+   "part": "嘉義市",
+   "file": "nlsc-chiayi-city.pmtiles",
+   "bytes": 4923411,
+   "sha256": "5f083a602d6096fd1dbed7fe3c68a4339749721df9775c53c07182431a08f478",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.389327,
+    23.442289,
+    120.509403,
+    23.518304
+   ],
+   "features": 165880,
+   "heightQuality": {
+    "reported": 165880
+   },
+   "convexHullFootprints": 2
+  },
+  {
+   "county": "嘉義縣",
+   "part": "嘉義縣",
+   "file": "nlsc-chiayi-county.pmtiles",
+   "bytes": 8205183,
+   "sha256": "6382a6a40dcadf834234ca1181fe8b4b259a97ded8e1cf3f37aa575440ce32df",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.119477,
+    23.219987,
+    120.949975,
+    23.634203
+   ],
+   "features": 233838,
+   "heightQuality": {
+    "reported": 233838
+   },
+   "convexHullFootprints": 32691
+  },
+  {
+   "county": "基隆市",
+   "part": "基隆市",
+   "file": "nlsc-keelung.pmtiles",
+   "bytes": 4226515,
+   "sha256": "f63f51db8bd82a7617f6bb694c3b4f388ea9f3a349a9960cc2fd058f0124488b",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    121.634649,
+    25.063393,
+    121.805308,
+    25.191192
+   ],
+   "features": 135197,
+   "heightQuality": {
+    "reported": 135197
+   },
+   "convexHullFootprints": 2879
+  },
+  {
+   "county": "宜蘭縣",
+   "part": "宜蘭縣",
+   "file": "nlsc-yilan.pmtiles",
+   "bytes": 5983050,
+   "sha256": "a57cd8b2aff5b24d24c3691ed561c0a8206a327a0806e4e8366a72edc893a222",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    121.352474,
+    24.320627,
+    121.957672,
+    24.984374
+   ],
+   "features": 180956,
+   "heightQuality": {
+    "reported": 180937,
+    "mesh-extent": 19
+   },
+   "convexHullFootprints": 28370
+  },
+  {
+   "county": "屏東縣",
+   "part": "屏東縣",
+   "file": "nlsc-pingtung.pmtiles",
+   "bytes": 7715820,
+   "sha256": "491e54b5425cbc8f489aaadf6a9645ff24389b14f638faee3807753064328b7f",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.354487,
+    21.899402,
+    120.899074,
+    22.88257
+   ],
+   "features": 191159,
+   "heightQuality": {
+    "reported": 191158,
+    "mesh-extent": 1
+   },
+   "convexHullFootprints": 5740
+  },
+  {
+   "county": "彰化縣",
+   "part": "彰化縣",
+   "file": "nlsc-changhua.pmtiles",
+   "bytes": 15479793,
+   "sha256": "9730bd34e39a25be06b5c735142ad9a3bab8cadb70251dfe9a244abd5cc2f95a",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.264529,
+    23.787781,
+    120.683389,
+    24.194122
+   ],
+   "features": 482260,
+   "heightQuality": {
+    "reported": 482260
+   },
+   "convexHullFootprints": 45606
+  },
+  {
+   "county": "新北市",
+   "part": "新北市",
+   "file": "nlsc-new-taipei.pmtiles",
+   "bytes": 15838249,
+   "sha256": "b1d2f96a3a823bade5852c2cb89e6cc95e5f2dc32a1414b6d8576880eccec31c",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    121.283521,
+    24.759365,
+    122.006038,
+    25.298559
+   ],
+   "features": 458574,
+   "heightQuality": {
+    "reported": 458569,
+    "estimated": 5
+   },
+   "convexHullFootprints": 46923
+  },
+  {
+   "county": "新竹市",
+   "part": "新竹市",
+   "file": "nlsc-hsinchu-city.pmtiles",
+   "bytes": 8144277,
+   "sha256": "fba774f97b424b0bb3e3d2891ad75e907e81a19a55df4e7e0e9cdfbd637568f7",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.881506,
+    24.713254,
+    121.032833,
+    24.851503
+   ],
+   "features": 271313,
+   "heightQuality": {
+    "reported": 271313
+   },
+   "convexHullFootprints": 485
+  },
+  {
+   "county": "新竹縣",
+   "part": "新竹縣",
+   "file": "nlsc-hsinchu-county.pmtiles",
+   "bytes": 6431714,
+   "sha256": "75a06d0833e0107debecc47f1351438e9d595aca911d0d9ec335b43571d2f347",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.935551,
+    24.450966,
+    121.401313,
+    24.945525
+   ],
+   "features": 195537,
+   "heightQuality": {
+    "reported": 195534,
+    "mesh-extent": 3
+   },
+   "convexHullFootprints": 26555
+  },
+  {
+   "county": "桃園市",
+   "part": "桃園市",
+   "file": "nlsc-taoyuan.pmtiles",
+   "bytes": 18719309,
+   "sha256": "f2578f0a18085aeb6086a75887a9d944fd3f4195763c81594aa2b9766780e1b7",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.987043,
+    24.630051,
+    121.439974,
+    25.119256
+   ],
+   "features": 592447,
+   "heightQuality": {
+    "reported": 592423,
+    "mesh-extent": 24
+   },
+   "convexHullFootprints": 62871
+  },
+  {
+   "county": "澎湖縣",
+   "part": "澎湖縣",
+   "file": "nlsc-penghu.pmtiles",
+   "bytes": 874738,
+   "sha256": "c5d5bc381bfa2d8fc71baa4e52f4e1a7c7a19518ae3bd7bd21c66583615b2e16",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    119.316776,
+    23.18971,
+    119.692617,
+    23.751182
+   ],
+   "features": 17933,
+   "heightQuality": {
+    "reported": 17933
+   },
+   "convexHullFootprints": 1
+  },
+  {
+   "county": "臺中市",
+   "part": "臺中市-east",
+   "file": "nlsc-taichung-east.pmtiles",
+   "bytes": 17658350,
+   "sha256": "5bcd7d4c547df8f80582afb271856434dc35708e37e6c9517207864940fde02b",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.678068,
+    24.005647,
+    121.443593,
+    24.412511
+   ],
+   "features": 616504,
+   "heightQuality": {
+    "reported": 616504
+   },
+   "convexHullFootprints": 11536
+  },
+  {
+   "county": "臺中市",
+   "part": "臺中市-west",
+   "file": "nlsc-taichung-west.pmtiles",
+   "bytes": 17972588,
+   "sha256": "241cccca3923578e8737cff243936f6683a81b6d86ca7f8b67a818fe0e8b8e9a",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.461113,
+    24.019639,
+    120.679174,
+    24.43767
+   ],
+   "features": 616504,
+   "heightQuality": {
+    "reported": 616503,
+    "mesh-extent": 1
+   },
+   "convexHullFootprints": 9427
+  },
+  {
+   "county": "臺南市",
+   "part": "臺南市",
+   "file": "nlsc-tainan.pmtiles",
+   "bytes": 23942148,
+   "sha256": "79185b0db67edf62b421472ff5173e44224045ca8378cc9017a3513626c912f8",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.036741,
+    22.890338,
+    120.656271,
+    23.41255
+   ],
+   "features": 748784,
+   "heightQuality": {
+    "reported": 748784
+   },
+   "convexHullFootprints": 70091
+  },
+  {
+   "county": "臺東縣",
+   "part": "臺東縣",
+   "file": "nlsc-taitung.pmtiles",
+   "bytes": 2504808,
+   "sha256": "1f573cd3d9b7f5a17ba7e57f097578d1bc823abac003d71bb1657ed4d76fa686",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.819979,
+    22.002718,
+    121.598714,
+    23.441967
+   ],
+   "features": 57938,
+   "heightQuality": {
+    "reported": 57918,
+    "mesh-extent": 20
+   },
+   "convexHullFootprints": 2613
+  },
+  {
+   "county": "花蓮縣",
+   "part": "花蓮縣",
+   "file": "nlsc-hualien.pmtiles",
+   "bytes": 7380258,
+   "sha256": "eee155b06332555af0515374681f57f82ba55152fd08e5abb6403b50a1f12c99",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    121.056208,
+    23.099088,
+    121.770156,
+    24.339835
+   ],
+   "features": 241523,
+   "heightQuality": {
+    "reported": 241523
+   },
+   "convexHullFootprints": 9209
+  },
+  {
+   "county": "苗栗縣",
+   "part": "苗栗縣",
+   "file": "nlsc-miaoli.pmtiles",
+   "bytes": 8876756,
+   "sha256": "d4455ad6e94a38d7eaf5c10c0db0f4826ef98b8ade5d1cf9682ce35578e9c83f",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.627428,
+    24.289372,
+    121.251457,
+    24.74037
+   ],
+   "features": 261599,
+   "heightQuality": {
+    "reported": 261580,
+    "mesh-extent": 19
+   },
+   "convexHullFootprints": 37672
+  },
+  {
+   "county": "連江縣",
+   "part": "連江縣",
+   "file": "nlsc-lienchiang.pmtiles",
+   "bytes": 267503,
+   "sha256": "794f3866203868dec723ca21527d38a8e61e6359c8995ece2376e1fce32bd927",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    119.910696,
+    25.949262,
+    120.510536,
+    26.382688
+   ],
+   "features": 9159,
+   "heightQuality": {
+    "reported": 9159
+   },
+   "convexHullFootprints": 1
+  },
+  {
+   "county": "金門縣",
+   "part": "金門縣",
+   "file": "nlsc-kinmen.pmtiles",
+   "bytes": 1319766,
+   "sha256": "0a8ca7e404539d5a11bc09b0a4b2d0c51598f4d921cbbf8821ada54c8fb06ad4",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    118.212655,
+    24.38711,
+    118.471594,
+    24.529233
+   ],
+   "features": 46840,
+   "heightQuality": {
+    "reported": 46840
+   },
+   "convexHullFootprints": 55
+  },
+  {
+   "county": "雲林縣",
+   "part": "雲林縣",
+   "file": "nlsc-yunlin.pmtiles",
+   "bytes": 9472104,
+   "sha256": "bf38c0bc889a62d189735957a0a45be6e59071fbbcd62f59a3c753d472523aec",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.138725,
+    23.509359,
+    120.726057,
+    23.832233
+   ],
+   "features": 282481,
+   "heightQuality": {
+    "reported": 282475,
+    "estimated": 6
+   },
+   "convexHullFootprints": 37123
+  },
+  {
+   "county": "高雄市",
+   "part": "高雄市",
+   "file": "nlsc-kaohsiung.pmtiles",
+   "bytes": 24501580,
+   "sha256": "d947f5424b718272f9433e73c8c40b5e9d9be8e2225b78115d9f452142cc55fa",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    120.176902,
+    22.475983,
+    121.02679,
+    23.456789
+   ],
+   "features": 801550,
+   "heightQuality": {
+    "reported": 801256,
+    "estimated": 294
+   },
+   "convexHullFootprints": 44024
+  },
+  {
+   "county": "臺北市",
+   "part": "taipei-114",
+   "file": "nlsc-taipei-114.pmtiles",
+   "bytes": 13297558,
+   "sha256": "0d92fcf298677d84f67b149d2bcc817c9149a2e267b34953e0e07acd74d095c1",
+   "minZoom": 14,
+   "maxZoom": 14,
+   "bounds": [
+    121.450857,
+    24.962448,
+    121.66625,
+    25.208936
+   ],
+   "features": 364609,
+   "heightQuality": {
+    "reported": 364589,
+    "mesh-extent": 20
+   },
+   "convexHullFootprints": 0,
+   "provider": "臺北市都發局 114 年版 LoD1",
+   "vintage": "114",
+   "idPrefix": "",
+   "providerKey": "TPE-LoD1-114",
+   "uidPrefix": "tp3d-",
+   "heightField": "H",
+   "license": "Taipei-City-Open-Data"
+  }
+ ],
+ "providers": {
+  "臺北市都發局 114 年版 LoD1": {
+   "county": "臺北市",
+   "vintage": "114",
+   "idPrefix": "",
+   "providerKey": "TPE-LoD1-114",
+   "uidPrefix": "tp3d-",
+   "source": "Taipei City Urban Development Dept. LOD1_2025 SceneServer (historygis.udd.gov.taipei), official H field",
+   "license": "Taipei City open data (free I3S access per uddtp.gitbook.io/tpgis/ch6/6.2); non-commercial use with attribution"
+  }
+ }
+}
